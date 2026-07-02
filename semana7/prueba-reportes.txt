@@ -1,0 +1,13 @@
+Al consultar la ruta GET http://localhost:3000/reportes, el servidor devuelve la lista de reportes almacenados en memoria.
+
+Ejemplo de respuesta:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Da�o en alumbrado p�blico"
+  }
+]
+
+Esto demuestra que la API permite registrar y consultar reportes correctamente mientras el servidor est� en ejecuci�n.
